@@ -1,0 +1,5 @@
+chroma_db/*
+chroma_db/
+/chroma_db
+events.db
+secret.py
